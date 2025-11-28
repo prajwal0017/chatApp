@@ -1,0 +1,85 @@
+/* Body background */
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+	background: #f0f2f5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+/* Login Box */
+.login-container {
+	width: 400px;
+	background: #ffffff;
+	padding: 25px;
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.login-container h2 {
+	text-align: center;
+	margin-bottom: 20px;
+	color: #333;
+}
+
+/* Labels */
+.login-container label {
+	display: block;
+	font-size: 14px;
+	margin-bottom: 5px;
+	color: #444;
+}
+
+/* Input Fields */
+.login-container input {
+	width: 100%;
+	padding: 10px;
+	margin-bottom: 15px;
+	border-radius: 6px;
+	border: 1px solid #ccc;
+	font-size: 15px;
+}
+
+/* Button */
+.btn {
+	width: 100%;
+	padding: 10px;
+	background: #007bff;
+	border: none;
+	border-radius: 6px;
+	color: white;
+	font-size: 16px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+.btn:hover {
+	background: #0056b3;
+}
+.small-text {
+	margin-top: 15px;
+	font-size: 14px;
+	text-align: center;
+	color: #444;
+}
+
+.small-text .link {
+	color: #007bff;
+	text-decoration: none;
+	margin-left: 5px;
+	font-weight: bold;
+}
+
+.small-text .link:hover {
+	text-decoration: underline;
+}
+.error {
+	color: red;
+	font-size: 14px;
+	margin-bottom: 10px;
+	text-align: center;
+}
